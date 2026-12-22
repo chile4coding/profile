@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@prisma/client": "^5.10.0",
-    "bullmq": "^5.76.5",
+    "bullmq": "^6.9.0",
     "connect-pg-simple": "^10.0.0",
     "cookie-parser": "^1.4.6",
     "crypto": "^1.0.1",
